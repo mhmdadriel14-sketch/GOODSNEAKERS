@@ -1,0 +1,314 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eaf3ff;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    background:#0047AB;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 3px 10px rgba(0,0,0,.3);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:70px;
+    margin-right:15px;
+}
+
+.logo h2{
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px;
+    background:linear-gradient(135deg,#0057d8,#0099ff);
+    color:white;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:35px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:white;
+    color:#0047AB;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:10px;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffd000;
+    color:black;
+}
+
+.hero-image{
+    width:45%;
+}
+
+.hero-image img{
+    width:100%;
+    animation:zoom 3s infinite;
+}
+
+@keyframes zoom{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.05);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* ==========================
+   PRODUK
+========================== */
+
+.produk{
+    padding:60px;
+}
+
+.produk h2{
+    text-align:center;
+    color:#0047AB;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    text-align:center;
+    padding:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:15px;
+    color:#0047AB;
+}
+
+.card p{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+    margin:15px;
+}
+
+.card button{
+    background:#0057d8;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#002f7a;
+}
+
+/* ==========================
+   FITUR
+========================== */
+
+.fitur{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:50px;
+    background:#0047AB;
+}
+
+.fitur-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.fitur-box i{
+    font-size:45px;
+    color:#0057d8;
+    margin-bottom:15px;
+}
+
+.fitur-box h3{
+    margin-bottom:10px;
+    color:#0047AB;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#00357d;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    font-size:18px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1000px){
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text,
+.hero-image{
+width:100%;
+}
+
+.hero-text{
+margin-bottom:40px;
+}
+
+.card-container{
+grid-template-columns:repeat(2,1fr);
+}
+
+.fitur{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:700px){
+
+.card-container{
+grid-template-columns:1fr;
+}
+
+.fitur{
+grid-template-columns:1fr;
+}
+
+.hero-text h1{
+font-size:35px;
+}
+
+.hero-text p{
+font-size:17px;
+}
+
+.logo h2{
+font-size:20px;
+}
+
+nav ul li{
+margin:10px;
+}
+
+}
